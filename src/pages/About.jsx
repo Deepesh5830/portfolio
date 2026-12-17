@@ -17,10 +17,10 @@ const experience = [
 ];
 
 const About = () => (
-    <main className="bg-black flex justify-center flex-col items-center px-5 py-24">
+    <main className="bg-black flex justify-center flex-col items-center px-5 py-28">
         <section className="w-full max-w-[1120px]">
-            <p className="text-yellow-500 font-semibold tracking-widest mb-3">ABOUT ME</p>
-            <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">Full-Stack Developer</h1>
+            <p className="section-kicker mb-3">ABOUT ME</p>
+            <h1 className="page-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">Full-Stack Developer</h1>
             <p className="text-gray-300 text-lg leading-relaxed max-w-[950px]">
                 I’m Deepesh Kumar Ahirwar, a Full-Stack Developer with over three years of professional experience. I’ve worked at Aurasoft Digitech and FairWin Global Private Limited, building and maintaining web applications with React.js, Redux, Node.js, Express.js, and MongoDB. My work spans responsive interfaces, backend APIs, admin panels, and PayPal payment integration. I also have hands-on experience with Hostinger VPS, AWS, Google Cloud, and CI/CD pipelines.
             </p>
@@ -33,12 +33,12 @@ const About = () => (
             <a href="/CV-Deepesh.pdf" download className="inline-flex mt-7 rounded-full py-3 px-6 bg-yellow-300 text-black font-semibold hover:bg-yellow-200">Download CV</a>
         </section>
 
-        <section className="w-full max-w-[1120px] mt-16">
-            <p className="text-yellow-500 font-semibold tracking-widest mb-3">CAREER HISTORY</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">Experience</h2>
+        <section className="w-full max-w-[1120px] mt-20">
+            <p className="section-kicker mb-3">CAREER HISTORY</p>
+            <h2 className="page-heading text-3xl sm:text-4xl font-bold text-white mb-8">Experience</h2>
             <div className="grid md:grid-cols-2 gap-5">
                 {experience.map((item) => (
-                    <article key={item.company} className="rounded-xl border border-white/10 bg-white/[0.04] p-6">
+                    <article key={item.company} className="experience-card p-6 sm:p-7 hover:border-teal-200/30 transition-colors">
                         <p className="text-yellow-400 text-sm font-semibold">{item.dates}</p>
                         <h3 className="text-xl text-white font-bold mt-2">{item.role}</h3>
                         <p className="text-gray-300 mb-4">{item.company}</p>
@@ -51,7 +51,7 @@ const About = () => (
         </section>
 
         <section className="w-full max-w-[1120px] mt-12">
-            <p className="text-yellow-500 font-semibold tracking-widest mb-3">EDUCATION</p>
+            <p className="section-kicker mb-3">EDUCATION</p>
             <Education />
         </section>
     </main>

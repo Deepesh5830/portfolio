@@ -1,36 +1,16 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import ReactPlayer from 'react-player';
 
-const IntroductionVideo = () => {
-
-  const [isVisible1, setIsVisible1] = useState(window.innerWidth <= 530);
-  const handleResize = () => {
-    setIsVisible1(window.innerWidth <= 530);
-  };
-
-  useEffect(() => {
-    window.addEventListener("resize", handleResize);
-    return () => {
-      window.removeEventListener("resize", handleResize);
-    };
-  }, []);
-  return (
-    <div className='flex justify-center bg-black flex-col content-center items-center py-10 mb-5'>
-      <div className='py-10'>
-        <h1 className='text-white font-bold text-[44px]'>A Glimpse Into My World</h1>
-        <h6 className='text-white'>Take a moment to watch this introductory video and get to know me better.</h6>
-      </div>
-      <div className="relative max-w-[1120px]">
-        <ReactPlayer
-          url="https://www.youtube.com/watch?v=o8cbvazyFoQ"
-          // url="\public\introduction.mp4"
-          controls
-          width={`${isVisible1 ? "100%" : "1120px"} `}
-          // height="100%"
-        />
-      </div>
+const IntroductionVideo = () => (
+  <section className="rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.045] to-transparent p-5 sm:p-8">
+    <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+      <div><p className="section-kicker">A LITTLE MORE ABOUT ME</p><h2 className="text-2xl sm:text-3xl font-bold text-white mt-2">A glimpse into my world</h2></div>
+      <p className="text-sm text-gray-400 max-w-md">A short introduction to the person behind the projects.</p>
     </div>
-  );
-};
+    <div className="overflow-hidden rounded-2xl border border-white/10 aspect-video bg-black">
+      <ReactPlayer url="https://www.youtube.com/watch?v=o8cbvazyFoQ" controls width="100%" height="100%" />
+    </div>
+  </section>
+);
 
 export default IntroductionVideo;

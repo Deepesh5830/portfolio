@@ -1,86 +1,28 @@
-import React, { useEffect, useState } from 'react';
-import { FaMapSigns, FaPhone, FaPaperPlane } from 'react-icons/fa';
+import React from 'react';
+import { FaMapMarkerAlt, FaPhone, FaEnvelope } from 'react-icons/fa';
 
-const Contact = () => {
-    const [isVisible1, setIsVisible1] = useState(window.innerWidth <= 430);
-    const handleResize = () => {
-        setIsVisible1(window.innerWidth <= 430);
-    };
-    useEffect(() => {
-        window.addEventListener("resize", handleResize);
-        return () => {
-            window.removeEventListener("resize", handleResize);
-        };
-    }, []);
-    return (
-        <div className="max-w-[1120px] container mx-auto px-4">
+const contacts = [
+    { title: 'Location', value: 'Indore, Madhya Pradesh', icon: <FaMapMarkerAlt /> },
+    { title: 'Phone', value: '+91 75828 73793', href: 'tel:+917582873793', icon: <FaPhone /> },
+    { title: 'Email', value: 'deepeshkhurai@gmail.com', href: 'mailto:deepeshkhurai@gmail.com', icon: <FaEnvelope /> },
+];
 
-            {/* Contact Info */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
-                <div className="p-6 text-center text-white shadow-lg rounded-md">
-                    <div className="flex justify-center mb-4 text-3xl text-yellow-500">
-                        <FaMapSigns size={60} />
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">Address</h3>
-                    <p>City - Khurai, Teh - Khurai, Dist - Sagar, (M.P.) Pin - 470117</p>
-                </div>
-
-                <div className="p-6 text-center text-white shadow-lg rounded-md">
-                    <div className="flex justify-center mb-4 text-3xl text-yellow-500">
-                        <FaPhone size={60} />
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">Contact Number</h3>
-                    <p>+917582873793</p>
-                </div>
-
-                <div className="p-6 text-center text-white  shadow-lg rounded-md">
-                    <div className="flex justify-center mb-4 text-3xl text-yellow-500">
-                        <FaPaperPlane size={60} />
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">Email Address</h3>
-                    <p>
-                        <a href="mailto:deepeshkhurai@gmail.com" className="text-yellow-500 hover:underline">
-                            deepeshkhurai@gmail.com
-                        </a>
-                    </p>
-                </div>
-            </div>
-
-            <div className="hero w-full max-w-[1120px] mt-16">
-
-                <div className={`${isVisible1 ? ' hidden' : ''}`}>
-                    <img
-                        src="http://res.cloudinary.com/dfckycekq/image/upload/v1731647697/qyfguqbsrelhkluqg5wg.png"
-                        alt="Hero2"
-                        className={`${isVisible1 ? 'relative w-full h-auto  mx-auto opacity-75' : 'w-full h-auto  mx-auto opacity-75'}`}
-                    // className='w-full h-auto  mx-auto opacity-75'
-                    />
-                </div>
-                <div className="p-6 bg-white shadow-lg rounded-md w-full">
-                    <form action="" method="POST" className="space-y-4">
-                        <div>
-                            <input type="text" name="name" placeholder="Your Name" required className="w-full p-2 border border-gray-300 rounded-md" />
-                        </div>
-                        <div>
-                            <input type="email" name="_replyto" placeholder="Your Email" required className="w-full p-2 border border-gray-300 rounded-md" />
-                        </div>
-                        <div>
-                            <input type="text" name="subject" placeholder="Subject" required className="w-full p-2 border border-gray-300 rounded-md" />
-                        </div>
-                        <div>
-                            <textarea name="message" placeholder="Message" required className="w-full p-2 border border-gray-300 rounded-md" rows="5"></textarea>
-                        </div>
-                        <div>
-                            <button type="submit" className="bg-blue-500 text-white py-2 px-4 rounded-md hover:bg-blue-600">
-                                Send Message
-                            </button>
-                        </div>
-                    </form>
-                </div>
-
-            </div>
+const Contact = () => (
+    <section className="max-w-[1120px] w-full mt-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {contacts.map((item) => (
+                <article className="contact-card p-6" key={item.title}>
+                    <span className="inline-grid place-items-center w-11 h-11 rounded-xl bg-teal-300/10 text-yellow-400 text-lg">{item.icon}</span>
+                    <h2 className="text-white font-bold mt-4">{item.title}</h2>
+                    {item.href ? <a href={item.href} className="text-gray-400 hover:text-yellow-300 break-words">{item.value}</a> : <p className="text-gray-400">{item.value}</p>}
+                </article>
+            ))}
         </div>
-    );
-};
+        <div className="mt-6 rounded-2xl border border-white/10 bg-gradient-to-r from-teal-300/10 via-white/[0.03] to-transparent p-7 sm:p-9 flex flex-col sm:flex-row gap-5 items-start sm:items-center justify-between">
+            <div><p className="section-kicker">READY WHEN YOU ARE</p><h2 className="text-2xl font-bold text-white mt-2">Let’s build something useful.</h2></div>
+            <a href="mailto:deepeshkhurai@gmail.com?subject=Project%20Enquiry" className="rounded-full bg-yellow-300 px-6 py-3 font-bold text-black hover:bg-yellow-200">Send an email <span aria-hidden="true">↗</span></a>
+        </div>
+    </section>
+);
 
 export default Contact;

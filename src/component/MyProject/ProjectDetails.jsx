@@ -1,103 +1,47 @@
-import React, { useState } from 'react'
-import { FaSortUp } from 'react-icons/fa';
-import { useNavigate, useParams } from 'react-router-dom';
-import projectData from "./Project.json";
+import React, { useState } from 'react';
+import { GiCoffeeCup } from 'react-icons/gi';
 import { IoClose } from 'react-icons/io5';
+import { useNavigate, useParams } from 'react-router-dom';
+import projectData from './Project.json';
 
 const ProjectDetails = () => {
     const [selectedImage, setSelectedImage] = useState(null);
-
     const navigate = useNavigate();
     const { id } = useParams();
-    const project = projectData.find((p) => p.id === parseInt(id));
+    const project = projectData.find((item) => item.id === Number(id));
 
-    const openImageViewer = (image) => {
-        setSelectedImage(image);
-    };
-
-    const closeImageViewer = () => {
-        setSelectedImage(null);
-    };
-
-    if (!project) {
-        return <p>Project not found.</p>;
-    }
+    if (!project) return <main className="bg-black px-5 py-32 text-center text-white">Project not found.</main>;
 
     return (
-        <div className='flex justify-center bg-black px-5 pt-10'>
-            <div className='max-w-full sm:max-w-[1120px] py-6 sm:py-12'>
-                <div className='flex flex-col sm:flex-row justify-between my-10 flex-wrap'>
-                    <div className='max-w-full sm:max-w-[660px]'>
-                        <p className="flex gap-2 text-[20px] mb-6 text-white">
-                            Project <h1 className="font-bold text-yellow-500">Description</h1>
-                        </p>
-
-                        <p className='mb-6 text-gray-400'>{project?.description}
-                        </p>
-                        {/* <div className='border-b border-b-p_color mb-6'></div> */}
-
-                    </div>
-                    <div className=''>
-                        <p className="flex gap-2 text-[20px] mb-6 text-white">
-                            Project
-                            <h1 className="font-bold text-yellow-500">Details</h1>
-                        </p>
-                        <div className='flex border-b pb-2 mb-2'>
-                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> Project Name: </h3>
-                            <span className='ml-1 text-gray-400'>{project?.projectName}</span>
-                        </div>
-                        <div className='flex border-b pb-2 mb-2'>
-                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> My Role: </h3>
-                            <span className='ml-1 text-gray-400'>{project?.role}</span>
-                        </div>
-                        {project?.technologies?.length > 0 && <div className='flex border-b pb-2 mb-2'>
-                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> Technologies: </h3>
-                            <span className='ml-1 text-gray-400'>{project.technologies.join(', ')}</span>
-                        </div>}
-                        {project?.ProjectURL && <div className='flex border-b pb-2 mb-2'>
-                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> Project URL: </h3>
-                            <span className='ml-1 text-gray-400'> <a href="http://157.173.222.142" target="_blank" rel="noopener noreferrer">
-                                http://157.173.222.142
-                            </a></span>
-                        </div>}
-                    </div>
+        <main className="bg-black px-5 pt-28 pb-16 flex justify-center">
+            <article className="w-full max-w-[1120px]">
+                <button onClick={() => navigate(-1)} className="text-sm text-gray-400 hover:text-yellow-300 mb-8">← Back to projects</button>
+                <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-teal-300/10 via-white/[0.035] to-transparent p-6 sm:p-10">
+                    <p className="section-kicker">PROJECT OVERVIEW</p>
+                    <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white mt-3">{project.projectName}</h1>
+                    <p className="text-yellow-300 font-semibold mt-4">{project.role}</p>
+                    <p className="text-gray-300 text-lg leading-relaxed max-w-[900px] mt-5">{project.description}</p>
+                    {project.technologies?.length > 0 && <div className="flex flex-wrap gap-2 mt-6">
+                        {project.technologies.map((technology) => <span className="rounded-full border border-white/10 bg-black/20 px-3 py-2 text-sm text-gray-300" key={technology}>{technology}</span>)}
+                    </div>}
                 </div>
+                <section className="mt-10">
+                    <div className="flex items-end justify-between gap-4 mb-5"><div><p className="section-kicker">GALLERY</p><h2 className="text-2xl font-bold text-white mt-2">Project visuals</h2></div></div>
+                    {project.image?.length ? <div className="grid sm:grid-cols-2 gap-4">
+                        {project.image.map((image, index) => <button className="overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03]" key={image} onClick={() => setSelectedImage(image)}>
+                            <img src={image} alt={`${project.projectName} screenshot ${index + 1}`} loading="lazy" className="w-full aspect-video object-cover transition-transform duration-300 hover:scale-[1.03]" />
+                        </button>)}
+                    </div> : <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-amber-300/10 via-white/[0.03] to-transparent p-12 grid place-items-center text-center">
+                        <GiCoffeeCup size={56} className="text-yellow-300" /><p className="text-gray-400 mt-4">Project images coming soon</p>
+                    </div>}
+                </section>
+                {selectedImage && <div className="fixed inset-0 z-[70] bg-black/90 p-5 grid place-items-center" onClick={() => setSelectedImage(null)}>
+                    <button aria-label="Close image" className="absolute top-6 right-6 rounded-full bg-white/10 p-3 text-white" onClick={() => setSelectedImage(null)}><IoClose size={24} /></button>
+                    <img src={selectedImage} alt={`${project.projectName} enlarged`} className="max-w-full max-h-[88vh] rounded-xl object-contain" />
+                </div>}
+            </article>
+        </main>
+    );
+};
 
-                <div className=" flex justify-center flex-wrap gap-4 mb-10">
-                    {project?.image?.map((image, index) => (
-                        <img
-                            key={index}
-                            src={image}
-                            alt={`${project.projectName} screenshot ${index + 1}`}
-                            className='max-w-[550px] w-full h-[350px] opacity-75 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-103 duration-300'
-                            onClick={() => openImageViewer(image)}
-                        />
-                    ))}
-                </div>
-                {/* Modal for image viewer */}
-                {selectedImage && (
-                    <div className="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50">
-                        <div className="relative">
-                            <img src={selectedImage} alt="Selected" className="max-w-full max-h-[90vh] border-4 border-white" />
-                            <button
-                                onClick={closeImageViewer}
-                                className="absolute top-2 right-2 text-white bg-black rounded-full px-3 py-1 hover:bg-yellow-600"
-                            >
-                                <IoClose size={24} />
-                            </button>
-                        </div>
-                    </div>
-                )}
-
-                <div className='text-center'>
-                    <span className='border rounded-full py-2 px-10 cursor-pointer bg-yellow-300 font-semibold' onClick={() => navigate(-1)} >
-                        Back
-                    </span>
-                </div>
-            </div>
-
-        </div >
-    )
-}
-
-export default ProjectDetails
+export default ProjectDetails;
