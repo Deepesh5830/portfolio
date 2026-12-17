@@ -39,7 +39,7 @@ const Navbar = () => {
             className="max-w-[400px] h-14 cursor-pointer flex justify-center items-center"
             onClick={() => { navigate("/"), setActiveTab("home") }}
           >
-            <h2 className="font-bold text-[30px] text-white">DEEPESH KUMAR</h2>
+            <h2 className="font-bold text-[20px] sm:text-[25px] md:text-[30px] text-white">DEEPESH KUMAR AHIRWAR</h2>
           </span>
 
           {isVisible ? (

@@ -1,87 +1,60 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import Education from '../component/About/Education';
 
-const About = () => {
-    const [isVisible1, setIsVisible1] = useState(window.innerWidth <= 430);
-    const handleResize = () => {
-        setIsVisible1(window.innerWidth <= 430);
-    };
-    useEffect(() => {
-        window.addEventListener("resize", handleResize);
-        return () => {
-            window.removeEventListener("resize", handleResize);
-        };
-    }, []);
-    return (
-        <div className='bg-black flex justify-center flex-col items-center p-5 '>
-            <div className="hero w-full max-w-[1120px] mt-16">
+const experience = [
+    {
+        role: 'Full-Stack Developer', company: 'FairWin Global Private Limited', dates: 'Aug 2024 – Oct 2026',
+        points: ['Built and maintained web application features with React.js, Node.js, Express.js, and MongoDB.', 'Developed responsive interfaces, backend APIs, and admin functionality; supported debugging and ongoing improvements.'],
+    },
+    {
+        role: 'Full-Stack Developer', company: 'Aurasoft Digitech Pvt. Ltd.', dates: 'Feb 2023 – Apr 2024',
+        points: ['Contributed to MERN stack applications across frontend interfaces, backend services, and database-backed features.', 'Collaborated with developers, designers, and stakeholders; supported testing and issue resolution.'],
+    },
+    {
+        role: 'MERN Stack Developer Intern', company: 'Dollop Infotech Pvt. Ltd.', dates: 'Jun 2022 – Jan 2023',
+        points: ['Worked on frontend interfaces, backend APIs, database schemas, and debugging using the MERN stack.'],
+    },
+];
 
-                <div className={`${isVisible1 ? ' hidden' : ''}`}>
-                    <img
-                        src="http://res.cloudinary.com/dfckycekq/image/upload/v1731647697/qyfguqbsrelhkluqg5wg.png"
-                        alt="Hero2"
-                        className={`${isVisible1 ? 'relative w-full h-auto  mx-auto opacity-75' : 'w-full h-auto  mx-auto opacity-75'}`}
-                    // className='w-full h-auto  mx-auto opacity-75'
-                    />
-                </div>
-                <div className='w-full max-w-[700px] flex flex-col justify-center gap-4'>
-                    <h2 className='text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white self-start'>About Me</h2>
-
-                    <p className='text-gray-400'>
-                        Hi! I am an experienced full stack developer with over 1.5 years of experience building dynamic web applications. I specialize in React.js, Next.js, Node.js, TypeScript and MongoDB, MySql, and also have a strong command over HTML, CSS, Tailwind CSS. As a problem solver and effective communicator, I have led projects such as an event management system and a search and find application and Hire Photographer,Flickstart OTT and Chat Application. Let's connect and bring your ideas to life!
-                    </p>
-                    <div className="rounded shadow-md text-gray-400">
-                        <table className="w-full table-auto">
-                            <tbody>
-                                <tr className="">
-                                    <td className="py-2 font-semibold">Name:</td>
-                                    <td className="py-2">Deepesh Kumar</td>
-                                </tr>
-                                <tr className="">
-                                    <td className="py-2 font-semibold">Date of Birth:</td>
-                                    <td className="py-2">Jun 15, 1993</td>
-                                </tr>
-                                <tr className="">
-                                    <td className="py-2 font-semibold">Address:</td>
-                                    <td className="py-2">Indore</td>
-                                </tr>
-                                <tr className="">
-                                    <td className="py-2 font-semibold">Email:</td>
-                                    <td className="py-2">
-                                        <a href="mailto:deepeshkhurai@gmail.com" className="text-yellow-500">deepeshkhurai@gmail.com</a>
-                                    </td>
-                                </tr>
-                                <tr className="">
-                                    <td className="py-2 font-semibold">Phone:</td>
-                                    <td className="py-2">
-                                        <a href="tel:+917582873793" className="text-yellow-500">+91 7582873793</a>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                        <h2 className='text-[20px] font-bold text-white mb-4'>Please download my cv for full details</h2>
-                        {/* <button
-                            onClick={() => window.location.href = 'https://res.cloudinary.com/dgtrp5bxo/image/upload/v1731746902/jbnh90bokkrocvqilodr.pdf'}
-                            className="mt-4 border rounded-full py-2 px-5 cursor-pointer bg-yellow-300 text-black"
-                        >
-                            Download CV
-                        </button> */}
-                        <a
-                            className="mt-4 border rounded-full py-2 px-5 cursor-pointer bg-yellow-300 text-black"
-                            href="http://res.cloudinary.com/dgtrp5bxo/image/upload/v1732016990/z9whulr9bt0ywtez2qfw.pdf" download>
-                            Download PDF
-                        </a>
-                    </div>
-                </div>
-
+const About = () => (
+    <main className="bg-black flex justify-center flex-col items-center px-5 py-24">
+        <section className="w-full max-w-[1120px]">
+            <p className="text-yellow-500 font-semibold tracking-widest mb-3">ABOUT ME</p>
+            <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">Full-Stack Developer</h1>
+            <p className="text-gray-300 text-lg leading-relaxed max-w-[950px]">
+                I’m Deepesh Kumar Ahirwar, a Full-Stack Developer with over three years of professional experience. I’ve worked at Aurasoft Digitech and FairWin Global Private Limited, building and maintaining web applications with React.js, Redux, Node.js, Express.js, and MongoDB. My work spans responsive interfaces, backend APIs, admin panels, and PayPal payment integration. I also have hands-on experience with Hostinger VPS, AWS, Google Cloud, and CI/CD pipelines.
+            </p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8 text-gray-300">
+                <p><span className="text-yellow-400 font-semibold">Location</span><br />Indore, Madhya Pradesh</p>
+                <p><span className="text-yellow-400 font-semibold">Email</span><br /><a className="hover:text-yellow-300" href="mailto:deepeshkhurai@gmail.com">deepeshkhurai@gmail.com</a></p>
+                <p><span className="text-yellow-400 font-semibold">Phone</span><br /><a className="hover:text-yellow-300" href="tel:+917582873793">+91 75828 73793</a></p>
+                <p><span className="text-yellow-400 font-semibold">Profiles</span><br /><a className="hover:text-yellow-300" href="https://www.linkedin.com/in/deepesh-kumar-89ba2a250/" target="_blank" rel="noreferrer">LinkedIn</a> · <a className="hover:text-yellow-300" href="https://github.com/Deepesh5830" target="_blank" rel="noreferrer">GitHub</a></p>
             </div>
+            <a href="/CV-Deepesh.pdf" download className="inline-flex mt-7 rounded-full py-3 px-6 bg-yellow-300 text-black font-semibold hover:bg-yellow-200">Download CV</a>
+        </section>
 
-            <div className='w-full max-w-[1120px]'>
-                <Education />
+        <section className="w-full max-w-[1120px] mt-16">
+            <p className="text-yellow-500 font-semibold tracking-widest mb-3">CAREER HISTORY</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">Experience</h2>
+            <div className="grid md:grid-cols-2 gap-5">
+                {experience.map((item) => (
+                    <article key={item.company} className="rounded-xl border border-white/10 bg-white/[0.04] p-6">
+                        <p className="text-yellow-400 text-sm font-semibold">{item.dates}</p>
+                        <h3 className="text-xl text-white font-bold mt-2">{item.role}</h3>
+                        <p className="text-gray-300 mb-4">{item.company}</p>
+                        <ul className="text-gray-400 space-y-2 list-disc pl-5">
+                            {item.points.map((point) => <li key={point}>{point}</li>)}
+                        </ul>
+                    </article>
+                ))}
             </div>
+        </section>
 
-        </div>
-    );
-};
+        <section className="w-full max-w-[1120px] mt-12">
+            <p className="text-yellow-500 font-semibold tracking-widest mb-3">EDUCATION</p>
+            <Education />
+        </section>
+    </main>
+);
 
 export default About;

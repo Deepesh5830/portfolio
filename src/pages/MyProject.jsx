@@ -1,14 +1,13 @@
-import React from 'react'
-import ProjectsCard from '../component/MyProject/ProjectsCard'
+import React from 'react';
+import ProjectsCard from '../component/MyProject/ProjectsCard';
 
-const MyProject = () => {
-    return (
-        <div className='py-24 px-5 bg-black flex justify-center flex-col items-center gap-6'>
-            <h1 className='text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white'>My Projects</h1>
-            <p className='text-gray-400 max-w-[1120px] text-center'>  I have successfully managed a diverse portfolio of projects, ranging from small-scale initiatives to large-scale endeavors. Below, I present key highlights of some of my major projects.</p>
-            <ProjectsCard/>
-        </div>
-    )
-}
+const MyProject = () => (
+    <main className="py-24 px-5 bg-black flex justify-center flex-col items-center gap-5">
+        <p className="text-yellow-500 font-semibold tracking-widest">SELECTED WORK</p>
+        <h1 className="text-4xl sm:text-5xl font-bold text-white text-center">Projects</h1>
+        <p className="text-gray-400 max-w-[900px] text-center leading-relaxed">A selection of web applications I’ve contributed to across e-commerce, booking, events, OTT, hospitality, and real-time messaging. Open a project to see my role and contribution.</p>
+        <ProjectsCard />
+    </main>
+);
 
-export default MyProject
+export default MyProject;

@@ -47,15 +47,13 @@ const ProjectDetails = () => {
                             <span className='ml-1 text-gray-400'>{project?.projectName}</span>
                         </div>
                         <div className='flex border-b pb-2 mb-2'>
-                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> Project Duration: </h3>
-                            <span className='ml-1 text-gray-400'>{project?.projectDuration}</span>
+                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> My Role: </h3>
+                            <span className='ml-1 text-gray-400'>{project?.role}</span>
                         </div>
-                        <div className='flex border-b pb-2 mb-2'>
-                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> Team Size: </h3>
-                            <span className='ml-1 text-gray-400'>
-                                {project?.teamSize}
-                            </span>
-                        </div>
+                        {project?.technologies?.length > 0 && <div className='flex border-b pb-2 mb-2'>
+                            <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> Technologies: </h3>
+                            <span className='ml-1 text-gray-400'>{project.technologies.join(', ')}</span>
+                        </div>}
                         {project?.ProjectURL && <div className='flex border-b pb-2 mb-2'>
                             <h3 className='flex items-center text-yellow-300 font-semibold'><FaSortUp className='rotate-90 mr-2' /> Project URL: </h3>
                             <span className='ml-1 text-gray-400'> <a href="http://157.173.222.142" target="_blank" rel="noopener noreferrer">
@@ -68,9 +66,9 @@ const ProjectDetails = () => {
                 <div className=" flex justify-center flex-wrap gap-4 mb-10">
                     {project?.image?.map((image, index) => (
                         <img
-                            key={index} // Add a key prop for each element
+                            key={index}
                             src={image}
-                            alt={`Project ${index}`} // Updated alt to be more descriptive
+                            alt={`${project.projectName} screenshot ${index + 1}`}
                             className='max-w-[550px] w-full h-[350px] opacity-75 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-103 duration-300'
                             onClick={() => openImageViewer(image)}
                         />

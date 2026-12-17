@@ -1,20 +1,59 @@
 [
   {
     "id": 1,
-    "projectName": "Abanonya Dating App",
-    "projectDuration": "3 Month",
-    "teamSize": "2",
-    "ProjectURL": null,
-    "image": [
-      "http://res.cloudinary.com/dfckycekq/image/upload/v1731648012/y6xdevhdah2exlgdv0jg.png"
+    "projectName": "Qahwah | E-commerce Platform",
+    "role": "Full-Stack Developer",
+    "technologies": [
+      "React.js",
+      "Redux",
+      "Node.js",
+      "CSS",
+      "Bootstrap",
+      "PayPal REST APIs"
     ],
-    "description": "This project involves developing a modern dating app with a user-friendly interface, advanced matching algorithms, and real-time messaging. Additionally, an admin panel will be created to manage user accounts, content, and analytics. The backend infrastructure will focus on secure user authentication, data storage, and integration of third-party services. Deployment and maintenance will ensure smooth operation and ongoing updates for optimal performance and security.The MERN stack will serve as the foundation for this project, comprising MongoDB for the database, Express.js for the backend framework, React.js for the frontend user interface, and Node.js for server-side runtime. This technology stack offers a seamless development experience, enabling efficient data management, robust server-side logic, dynamic user interfaces, and scalable applications."
+    "projectDuration": null,
+    "teamSize": null,
+    "ProjectURL": null,
+    "image": [],
+    "description": "Qahwah is an e-commerce platform for coffee and related products. It supports shopping and checkout for both registered customers and guest users, with secure payment processing through PayPal. As a Full-Stack Developer, I worked on the frontend, backend, and admin panel. I built responsive interfaces with React.js, CSS, and Bootstrap, managed state with Redux, developed Node.js APIs, connected frontend flows to backend services, implemented guest and authenticated shopping, integrated PayPal REST APIs, and contributed to product and operations management in the admin panel."
   },
   {
     "id": 2,
-    "projectName": "Event Management System (MECOC)",
-    "projectDuration": "3 Month",
-    "teamSize": "2",
+    "projectName": "HirePhotoGrapher | Booking Platform",
+    "role": "Full-Stack Developer",
+    "technologies": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "projectDuration": null,
+    "teamSize": null,
+    "ProjectURL": null,
+    "image": [
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1731648661/ivgemlxvfriqkvezetzy.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005767/agb0n9yp1x2ocamnqvzf.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005769/dct5ug1srsqjycdnktok.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005770/f9cw3op4mriddyc1fvou.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005771/ukuj7zdrdlcvvyukybcy.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005771/n5yt45plt6tpjllrrs3s.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005783/fzksokc4ojdlsobrmuig.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005783/htfuy6nsoby13dfh92c0.png"
+    ],
+    "description": "An online platform that connects clients with photographers for events and photoshoots. I handled end-to-end development across the frontend, backend, and admin panel. I built responsive React.js interfaces and Node.js/Express.js APIs for registration, bookings, payments, and messaging. MongoDB stores photographer profiles, client records, and booking data; the admin tools support profile and booking operations."
+  },
+  {
+    "id": 3,
+    "projectName": "Mecoc | Event Management App",
+    "role": "Full-Stack Developer",
+    "technologies": [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js"
+    ],
+    "projectDuration": null,
+    "teamSize": null,
     "ProjectURL": null,
     "image": [
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732004575/xtgdh6egxuczsm61wnyc.png",
@@ -23,29 +62,58 @@
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732004578/nwih4czqraji0dxfuebt.png",
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732004578/sne1ma96kjbpjrobhedo.png"
     ],
-    "description": "The Mecoc Event Management App aims to streamline event organization processes, providing a comprehensive platform for managing events, attendees, schedules, and resources. The project involves the development of both frontend mobile applications and a backend admin panel to facilitate efficient event management.Admin Panel Development: Design and develop an intuitive admin panel interface for managing events, attendees, resources, and other aspects of the event management system.Backend Development: Implement robust backend logic and API endpoints using the MERN (MongoDB, Express.js, React.js, Node.js) stack to support the functionality required by the admin panel and mobile applications.Integration with Mobile Team: Collaborate closely with the mobile development team, providing well-documented APIs and ensuring seamless integration between the admin panel and mobile applications.Team Coordination: Work effectively within a team of four developers, coordinating tasks, sharing progress updates, and addressing any technical challenges or dependencies."
-  },
-  {
-    "id": 3,
-    "projectName": "Search And Find Application",
-    "projectDuration": "1 Month",
-    "teamSize": "2",
-    "ProjectURL": null,
-    "image": [
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005030/do456vv3oivxloslipp2.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005031/nkcnlucd5makvhs48hdk.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005032/xzj9hyyi6b4kqo3iskho.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005032/fo4a10k0wll9nxug6rgw.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005032/uybcwg9l8ewevjoh74oy.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005045/iecw00ertmhjkwrb5mma.png"
-    ],
-    "description": "The Search and Find application is designed to help users quickly locate specific items or information within a designated database or repository. As a frontend and backend developer on this project, your role involves building both the user interface and the server-side logic to facilitate efficient searching and retrieval of data."
+    "description": "An event management solution for organizing events, attendees, schedules, and resources. I developed admin panel features and MERN backend APIs, and coordinated with the mobile development team to support documented APIs and smooth application integration."
   },
   {
     "id": 4,
-    "projectName": "FlickStar OTT",
-    "projectDuration": "1 Month",
-    "teamSize": "1",
+    "projectName": "Dating App",
+    "role": "Full-Stack Developer",
+    "technologies": [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js"
+    ],
+    "projectDuration": null,
+    "teamSize": null,
+    "ProjectURL": null,
+    "image": [
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1731648012/y6xdevhdah2exlgdv0jg.png"
+    ],
+    "description": "A dating application project with user profiles, matching, real-time messaging, and an admin panel. I contributed to the MERN stack application, including frontend and backend features, authentication, data storage, and third-party service integration."
+  },
+  {
+    "id": 5,
+    "projectName": "NextDay Company Website",
+    "role": "Full-Stack Developer",
+    "technologies": [
+      "MERN Stack",
+      "CMS",
+      "Responsive Design"
+    ],
+    "projectDuration": null,
+    "teamSize": null,
+    "ProjectURL": null,
+    "image": [
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005989/hqjwrt1gl3ba7wjibuu4.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005991/o7bbh8biris20pmrouso.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005991/lz3oeyq8dw2wbovedqxd.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005992/e06fciwk60vxlirlfnff.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005991/fvj0leuwcqwq2owaj9bo.png",
+      "https://res.cloudinary.com/dfckycekq/image/upload/v1732006003/melcmrk5xwkriuh4qwv6.png"
+    ],
+    "description": "A responsive company website showcasing services, projects, and solutions. I built frontend and backend components with the MERN stack, created a CMS for marketing content updates, and applied a mobile-first design for a consistent experience across devices."
+  },
+  {
+    "id": 6,
+    "projectName": "FlickStar | OTT Platform",
+    "role": "Frontend Developer",
+    "technologies": [
+      "Frontend Development",
+      "Responsive UI"
+    ],
+    "projectDuration": null,
+    "teamSize": null,
     "ProjectURL": null,
     "image": [
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732005246/da5unsssta8fiv8dhxt0.png",
@@ -58,13 +126,45 @@
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732005276/l3dqkvevuoafi6ecgddr.png",
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732005276/imlyxgefmj1h5yi6avv9.png"
     ],
-    "description": "Flickstart is an Over-the-Top (OTT) platform project designed to provide users with a seamless experience for streaming movies, TV shows, and other digital content. As a frontend developer on the project, your primary responsibility is to work on the user interface and user experience aspects of the platform. This involves collaborating with the design team to implement visually appealing and intuitive interfaces that enhance user engagement and satisfaction."
+    "description": "An OTT platform project for streaming movies, TV shows, and other digital content. I worked on frontend UI and user experience, collaborating with the design team to create clear, engaging viewing flows."
   },
   {
-    "id": 5,
-    "projectName": "Chat Application",
-    "projectDuration": "4 Month",
-    "teamSize": "1",
+    "id": 7,
+    "projectName": "Cutnova | Barber Booking App",
+    "role": "Developer",
+    "technologies": [],
+    "projectDuration": null,
+    "teamSize": null,
+    "ProjectURL": null,
+    "image": [],
+    "description": "A social networking and booking app concept for barbers. Barbers can create shop profiles, while users can discover nearby shops and book appointment time slots."
+  },
+  {
+    "id": 8,
+    "projectName": "Nitecapp | Hotel Management",
+    "role": "Node.js Developer",
+    "technologies": [
+      "Node.js",
+      "Backend APIs"
+    ],
+    "projectDuration": null,
+    "teamSize": null,
+    "ProjectURL": null,
+    "image": [],
+    "description": "A hotel management platform designed to digitize operational workflows. I contributed to the Node.js backend, including APIs, database-related functionality, and application features that support hotel operations."
+  },
+  {
+    "id": 9,
+    "projectName": "Chat App | Real-Time Messaging",
+    "role": "Full-Stack Developer",
+    "technologies": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "Real-Time Communication"
+    ],
+    "projectDuration": null,
+    "teamSize": null,
     "ProjectURL": null,
     "image": [
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732005576/fwmew2w5crp5zfrly69e.png",
@@ -72,56 +172,6 @@
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732005578/ry5ukdznep1mogyh99j9.png",
       "https://res.cloudinary.com/dfckycekq/image/upload/v1732005578/yef7zqu4ixnczw342xoi.png"
     ],
-    "description": "The Chat App project aims to develop a real-time messaging application that enables users to communicate seamlessly across various platforms ,This project will offer features such as instant messaging, group chats, multimedia sharing, and user authentication, Real-time Messaging: Provide users with the ability to send and receive messages instantly, facilitating seamless communication , Group Chats: Allow users to create and participate in group chats, enabling multiple users to communicate within a single conversation, Backend Development: Design and develop the backend infrastructure using technologies like Node.js and Express.js to handle user authentication, message storage, and real-time communication. Frontend Development: Create responsive and user-friendly frontend interfaces using frameworks like React.js allowing users to interact with the application seamlessly. Integration of Real-time Communication: Integrate real-time communication technologies, such as WebSockets or Socket.io, to enable instant message delivery and updates."
-  },
-  {
-    "id": 6,
-    "projectName": "Hire PhotoGrapher",
-    "projectDuration": "2 Month",
-    "teamSize": "1",
-    "ProjectURL": null,
-    "image": [
-      "http://res.cloudinary.com/dfckycekq/image/upload/v1731648661/ivgemlxvfriqkvezetzy.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005767/agb0n9yp1x2ocamnqvzf.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005769/dct5ug1srsqjycdnktok.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005770/f9cw3op4mriddyc1fvou.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005771/ukuj7zdrdlcvvyukybcy.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005771/n5yt45plt6tpjllrrs3s.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005783/fzksokc4ojdlsobrmuig.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005783/htfuy6nsoby13dfh92c0.png"
-    ],
-    "description": "Developed HirePhotoGrapher, an online platform designed to connect clients with professional photographers for events, photoshoots, and other photography services. As the sole developer, I was responsible for the complete end-to-end development of the application, including the front-end, back-end, and admin panel.Key Features and Responsibilities:Frontend Development: Built a dynamic, responsive user interface using React.js, allowing users to easily browse photographer portfolios, book services.Backend Development: Created robust back-end APIs with Node.js and Express.js to handle user registrations, bookings, payments, and messaging features.Database Management: Utilized MongoDB for flexible data storage, managing photographer profiles, client data, and booking history.Admin Panel: Developed a comprehensive admin panel to allow photographers to manage their profiles, view bookings, and interact with clients, as well as enabling the platform’s admin to oversee user activity and bookings.Security & Performance: Implemented best practices for data security, user authentication, and optimized the application for fast performance."
-  },
-  {
-    "id": 7,
-    "projectName": "Next Day Website",
-    "projectDuration": "1 Month",
-    "teamSize": "1",
-    "ProjectURL": null,
-    "image": [
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005989/hqjwrt1gl3ba7wjibuu4.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005991/o7bbh8biris20pmrouso.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005991/lz3oeyq8dw2wbovedqxd.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005992/e06fciwk60vxlirlfnff.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732005991/fvj0leuwcqwq2owaj9bo.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732006003/melcmrk5xwkriuh4qwv6.png"
-    ],
-    "description": "Developed and deployed the official website for NextDay Software Solutions, a dynamic, responsive platform showcasing the company’s services, projects, and solutions. Utilized the MERN stack to build both the front-end and back-end components, ensuring a seamless user experience. Key features include:Custom CMS: Built an easy-to-use content management system (CMS) for the marketing team to update site content without requiring technical knowledge.Responsive Design: Implemented a mobile-first approach to ensure the website is fully responsive across all devices."
-  },
-  {
-    "id": 8,
-    "projectName": "Hire PhotoGrapher Admin Panel",
-    "projectDuration": "3 Month",
-    "teamSize": "1",
-    "ProjectURL": null,
-    "image": [
-      "http://res.cloudinary.com/dfckycekq/image/upload/v1731648888/j9r0zaje4koqpel8s1wc.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732006610/q0njaowiiivfr01a5lxz.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732006611/ih0bdx83bb234eayf2ez.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732006612/ppv7ikihunsh665hjyqu.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732006611/adarnjwhoouxvvjkyha9.png",
-      "https://res.cloudinary.com/dfckycekq/image/upload/v1732006613/ljqfbvoyoocld0u5fw9m.png"
-    ],
-    "description": "Developed HirePhotoGrapher, an online platform designed to connect clients with professional photographers for events, photoshoots, and other photography services. As the sole developer, I was responsible for the complete end-to-end development of the application, including the front-end, back-end, and admin panel.Key Features and Responsibilities:Frontend Development: Built a dynamic, responsive user interface using React.js, allowing users to easily browse photographer portfolios, book services.Backend Development: Created robust back-end APIs with Node.js and Express.js to handle user registrations, bookings, payments, and messaging features.Database Management: Utilized MongoDB for flexible data storage, managing photographer profiles, client data, and booking history.Admin Panel: Developed a comprehensive admin panel to allow photographers to manage their profiles, view bookings, and interact with clients, as well as enabling the platform’s admin to oversee user activity and bookings.Security & Performance: Implemented best practices for data security, user authentication, and optimized the application for fast performance."
+    "description": "A messaging application project with instant messaging, group chats, multimedia sharing, and user authentication. I worked on responsive frontend interfaces and backend infrastructure for authentication, message storage, and real-time communication."
   }
 ]

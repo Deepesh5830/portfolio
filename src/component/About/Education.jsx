@@ -17,7 +17,7 @@ const Education = () => {
     const educationDetails = [
         {
             institution: 'R.G.P.V. University',
-            degree: 'Bachelor of Science',
+            degree: 'Bachelor of Engineering',
             fieldOfStudy: 'Computer Science',
             startDate: '2017',
             endDate: '2020',

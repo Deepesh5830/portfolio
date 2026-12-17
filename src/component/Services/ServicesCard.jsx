@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaFlask, FaLaptopCode, FaProjectDiagram, FaShieldAlt, FaShippingFast, FaUsers } from 'react-icons/fa';
+import { FaFlask, FaLaptopCode, FaProjectDiagram, FaShieldAlt, FaShippingFast, FaUsers, FaCloud } from 'react-icons/fa';
 
 const ServicesCard = () => {
   const servicesData = [
@@ -9,6 +9,7 @@ const ServicesCard = () => {
     { id: 4, title: 'Deployment Strategies', icon: <FaShippingFast size={60} /> },
     { id: 5, title: 'Web Application Security', icon: <FaShieldAlt size={60} /> },
     { id: 6, title: 'Client Collaboration', icon: <FaUsers size={60} /> },
+    { id: 7, title: 'Cloud Deployment & CI/CD', icon: <FaCloud size={60} /> },
   ];
 
   return (
